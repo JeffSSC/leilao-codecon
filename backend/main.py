@@ -1,7 +1,7 @@
 from fastapi import FastAPI
+from classes import ofertaProduto, ofertas
 
 app = FastAPI()
-
 
 @app.get("/")
 def read_root():
