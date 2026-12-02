@@ -1,7 +1,8 @@
 from fastapi import APIRouter
-from models import ofertaProduto, ofertas, produto, produtos
+from models import ofertaProduto, ofertas, produto
 
-from backend.src.backend import models
+# from backend.src.backend import models
+from .core.database import produtos, ofertas
 
 rotasProdutos = APIRouter()
 
