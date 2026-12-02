@@ -6,10 +6,6 @@ from .core.database import produtos, ofertas
 rotasOfertas = APIRouter()
 
 
-@rotasOfertas.get("/items/")
-def read_items():
-    return {"items": produtos}
-
 
 @rotasOfertas.post("/ofertas/")
 def create_oferta(oferta: ofertaProduto):

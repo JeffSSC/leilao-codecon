@@ -13,3 +13,7 @@ def create_item(item: produto):
     produtos.append(item)
 
     return {"item": item}
+
+@rotasProdutos.get("/produtos/")
+def read_items():
+    return {"items": produtos}
