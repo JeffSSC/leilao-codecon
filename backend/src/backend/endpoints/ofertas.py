@@ -19,3 +19,8 @@ def create_oferta(oferta: ofertaProduto):
                 return {"error": "Oferta abaixo do preço mínimo"}
 
     return {"error": "Produto não encontrado"}
+
+@rotasOfertas.get("/ofertas/")
+def read_ofertas():
+    return {"ofertas": ofertas}
+
