@@ -1,13 +1,15 @@
-from fastapi import FastAPI
-
+from fastapi import FastAPI, include_router
+from classes import produto, ofertaProduto, ofertas
+from endpoints.ofertas import rotasOfertas
+from endpoints.produto import rotasProdutos
 app = FastAPI()
 
+app.include_router(rotasOfertas)
+app.include_router(rotasProdutos)
 
-@app.get("/")
-def read_root():
-    return {"Hello": "World"}
+produtos = []
+ofertas = []
 
 
-@app.get("/items/{item_id}")
-def read_item(item_id: int, q: str = None):
-    return {"item_id": item_id, "q": q}
+
+
