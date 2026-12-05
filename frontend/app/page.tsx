@@ -35,7 +35,7 @@ export default function Home() {
               placeholder="Digite o que deseja buscar"
               className="NavSearchInput"
             />
-            <button className="NavSearchButton">Buscar</button>x
+            <button className="NavSearchButton">Buscar</button>
           </div>
         </div>
       </div>
