@@ -12,3 +12,4 @@ def create_item(item: produto):
     bancoProdutos.append(item)
 
     return {"item": item}
+
