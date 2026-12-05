@@ -30,12 +30,14 @@ export default function Home() {
           </div>
           <div className="NavSearch">
             <span className="NavSearchLabel">O Que Está Buscando?</span>
-            <input
-              type="text"
-              placeholder="Digite o que deseja buscar"
-              className="NavSearchInput"
-            />
-            <button className="NavSearchButton">Buscar</button>
+            <div>
+              <input
+                type="text"
+                placeholder="Digite o que deseja buscar"
+                className="NavSearchInput"
+              />
+              <button className="NavSearchButton">Buscar</button>
+            </div>
           </div>
         </div>
       </div>
