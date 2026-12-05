@@ -76,6 +76,7 @@
 
 .NavBtn {
   outline: 1px solid #333399;
+  color: #333399;
   padding: 4px 6px;
   cursor: pointer;
 }
@@ -214,7 +215,7 @@
 .ProductInfoRow {
   display: flex;
   width: 400px;
-  padding: 4px 4px;
+  padding: 12px 24px;
   background-color: #f9f5c7;
   justify-content: space-between;
 }

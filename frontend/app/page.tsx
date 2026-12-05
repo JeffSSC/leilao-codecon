@@ -108,6 +108,8 @@ export default function Home() {
                 type="number"
                 placeholder="Digite seu lance"
                 className="BiddingInputField"
+                min="0"
+                pattern="^\d*(\.\d{0,2})?$"
               />
               <button className="BiddingInputButton">Lance</button>
             </div>
