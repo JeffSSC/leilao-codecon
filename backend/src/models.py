@@ -21,3 +21,7 @@ class produto(BaseModel):
     descricao: str
     preco: float
     preco_minimo: float
+
+
+class produtos(BaseModel):
+    pass
