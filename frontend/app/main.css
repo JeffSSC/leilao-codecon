@@ -151,6 +151,10 @@
 }
 
 .BiddingBar {
+  background-color: red;
+  height: 12px !important;
+  width: 800px !important;
+  outline: none !important;
 }
 
 .BiddingInfo {
