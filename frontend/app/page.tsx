@@ -1,4 +1,7 @@
 import "./main.css";
+import { iniciarPolling } from "./lib/backend.tsx";
+
+iniciarPolling()
 
 export default function Home() {
   return (

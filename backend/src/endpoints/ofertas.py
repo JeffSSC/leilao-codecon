@@ -1,6 +1,6 @@
 from fastapi import APIRouter
 
-from ..models import ofertaProduto, ofertas, produto
+from ..models import ofertaProduto, ofertas, produto, produtos
 
 rotasOfertas = APIRouter()
 
