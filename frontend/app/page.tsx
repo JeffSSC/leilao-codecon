@@ -61,6 +61,7 @@ export default function Home() {
               <div className="ProductInfoTitle">Quantidade de Ofertas</div>
               <div className="ProductInfoText">300</div>
             </div>
+            <button className="StartAuctionButton">Iniciar Leilão</button>
           </div>
         </div>
         <div className="BiddingOptions">

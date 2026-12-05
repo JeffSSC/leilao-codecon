@@ -246,3 +246,13 @@
 .ProductDescriptionText:hover {
   color: red;
 }
+
+.StartAuctionButton {
+  background-color: #333399;
+  color: #ffffff;
+  border-radius: 0px !important;
+  font-size: 12px !important;
+  padding: 4px 14px !important;
+  margin-top: 12px;
+  cursor: pointer;
+}
