@@ -4,7 +4,11 @@ export default function Home() {
   return (
     <div className="page">
       <div className="Header">
-        <img src="/logo.png" alt="Logo" className="Logo" />
+        <img
+          src="https://web.archive.org/web/20060111051817im_/http://www.mercadolivre.com.br/org-img/logo_ml/MLB_v140x105b.gif"
+          alt="Logo"
+          className="Logo"
+        />
         <div className="NavWrapper">
           <div className="NavBtns">
             <a className="NavBtnTop">Cadastrar</a>
