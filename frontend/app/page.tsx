@@ -6,7 +6,33 @@ export default function Home() {
       <div className="Header">
         <img src="/logo.png" alt="Logo" className="Logo" />
         <div className="NavWrapper">
-          <div className=""></div>
+          <div className="NavBtns">
+            <a className="NavBtnTop">Cadastrar</a>
+            <a className="NavBtnTop">Perguntas</a>
+            <a className="NavBtnTop">Home</a>
+            <a className="NavBtnTop">Vender</a>
+            <a className="NavBtnTop">Minha Conta</a>
+            <a className="NavBtnTop">Mapa do Site</a>
+            <a className="NavBtnTop">Entrar</a>
+          </div>
+          <div className="NavOptions">
+            <a className="NavBtn">Navegar</a>
+            <a className="NavBtn">Vender</a>
+            <a className="NavBtn">Buscar</a>
+            <a className="NavBtn">Meu Mercado Livre</a>
+            <a className="NavBtn">Mercado Pago</a>
+            <a className="NavBtn">Comunidade</a>
+            <a className="NavBtn">Contato</a>
+          </div>
+          <div className="NavSearch">
+            <span className="NavSearchLabel">O Que Está Buscando?</span>
+            <input
+              type="text"
+              placeholder="Digite o que deseja buscar"
+              className="NavSearchInput"
+            />
+            <button className="NavSearchButton">Buscar</button>x
+          </div>
         </div>
       </div>
       <div className="ProductDetails">

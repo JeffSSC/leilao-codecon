@@ -39,15 +39,58 @@
 }
 
 .Header {
+  display: flex;
+  flex-direction: column;
 }
 
 .Logo {
 }
 
 .NavWrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  width: 800px;
+}
+
+.NavBtns {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.NavBtnTop {
+  color: #333399;
+  text-decoration: underline;
+}
+
+.NavOptions {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 8px !important;
+}
+
+.NavBtn {
+  outline: 1px solid #333399;
+  padding: 4px 17px;
+}
+
+.NavSearch {
+  background-color: yellow;
+}
+
+.NavSearchLabel {
+}
+
+.NavSearchInput {
+}
+
+.NavSearchButton {
 }
 
 .ProductDetails {
+  margin-top: 12px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -113,6 +156,7 @@
   outline: 1px solid #333399;
   width: 300px;
   height: 300px;
+  cursor: pointer;
 }
 
 .ProductImageNav {
