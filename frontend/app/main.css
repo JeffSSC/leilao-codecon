@@ -241,7 +241,7 @@
 .BiddingTotalValue {
   gap: 8px;
   display: flex;
-  font-size: 20px;
+  font-size: 24px;
 }
 
 .BiddingLabel {
