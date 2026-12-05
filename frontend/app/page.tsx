@@ -1,7 +1,8 @@
 import "./main.css";
-import { iniciarPolling } from "./lib/backend.tsx";
+import { iniciarPolling, registrarProduto } from "./lib/backend.tsx";
 
 iniciarPolling()
+registrarProduto()
 
 export default function Home() {
   return (
