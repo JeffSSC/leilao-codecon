@@ -1,10 +1,13 @@
 from fastapi import APIRouter
-from models import ofertaProduto, ofertas, produto
-from .core.database import produtos, ofertas
-# from backend.src.backend import models
+
+from ..models import ofertaProduto, ofertas, produto
 
 rotasOfertas = APIRouter()
 
+
+@rotasOfertas.get("/items/")
+def read_items():
+    return {"items": produtos}
 
 
 @rotasOfertas.post("/ofertas/")
@@ -19,8 +22,3 @@ def create_oferta(oferta: ofertaProduto):
                 return {"error": "Oferta abaixo do preço mínimo"}
 
     return {"error": "Produto não encontrado"}
-
-@rotasOfertas.get("/ofertas/")
-def read_ofertas():
-    return {"ofertas": ofertas}
-
