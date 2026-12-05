@@ -8,6 +8,14 @@ interface DadosAPI {
   message: string;
 }
 
+interface Oferta {
+  produto_id: number;
+  nome: string;
+  descricao: string;
+  preco: number;
+  preco_minimo: number;
+}
+
 let executando = true;
 
 export async function iniciarPolling(): Promise<void> {
@@ -18,14 +26,14 @@ export async function iniciarPolling(): Promise<void> {
     console.log('Dados recebidos:', data);
   } catch (error) {
     console.error('Erro na requisição:', error);
-  } finally {
-    // Agenda a próxima execução apenas após a atual terminar
-    if (executando) {
-      setTimeout(iniciarPolling, 2000);
-    }
   }
 }
 
-// Para interromper posteriormente:
-// executando = false;
+export async function pegarOferta(): Promise<void> {
+  try {
+    const { data } = await axios.get<Oferta>('http://localhost:8000/ofertas');
+  } catch (error) {
+    console.error('Erro na requisição:', error);
+  }
+}
 
