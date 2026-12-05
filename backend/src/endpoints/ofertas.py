@@ -1,19 +1,19 @@
 from fastapi import APIRouter
 
-from ..models import ofertaProduto, ofertas, produto, produtos
-
+from src.models import ofertaProduto, ofertas
+from src.core.database import bancoOfertas, bancoProdutos
 rotasOfertas = APIRouter()
 
 
-@rotasOfertas.get("/items/")
+@rotasOfertas.get("/ofertas/")
 def read_items():
-    return {"items": produtos}
+    return {"items": bancoOfertas}
 
 
 @rotasOfertas.post("/ofertas/")
 def create_oferta(oferta: ofertaProduto):
-    ofertas.append(oferta)
-    for produto in produtos:
+    bancoOfertas.append(oferta)
+    for produto in bancoProdutos:
         if produto.produto_id == oferta.produto_id:
             if oferta.oferta_total >= produto.preco_minimo:
                 return {"oferta": oferta}
