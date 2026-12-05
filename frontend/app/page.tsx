@@ -28,9 +28,9 @@ export default function Home() {
               alt="Product"
             ></img>
             <div className="ProductImageNav">
-              <div className="ProductImageNavBtn"></div>
+              <button className="ProductImageNavBtn">-</button>
               <div className="ProductImageNavLabel">1/4</div>
-              <div className="ProductImageNavBtn"></div>
+              <button className="ProductImageNavBtn">+</button>
             </div>
             <span className="ProductImageNavLabel">
               Clique na Foto para ampliar
@@ -72,7 +72,7 @@ export default function Home() {
             </div>
             <div className="BiddingInput">
               <input
-                type="text"
+                type="number"
                 placeholder="Digite seu lance"
                 className="BiddingInputField"
               />

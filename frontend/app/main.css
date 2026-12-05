@@ -94,6 +94,9 @@
 
 .ProductContent {
   display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 800px;
 }
 
 .ProductImageWrapper {
@@ -101,7 +104,9 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width: 400px;
+  width: 300px;
+  margin-left: 50px;
+  margin-top: 12px;
 }
 
 .ProductImage {
@@ -120,6 +125,10 @@
 }
 
 .ProductImageNavBtn {
+  width: 25px;
+  background-color: #333399;
+  border: none;
+  cursor: pointer;
 }
 
 .ProductImageNavLabel {
@@ -181,6 +190,9 @@
 }
 
 .BiddingInput {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .BiddingInput:focus {
@@ -201,7 +213,7 @@
   color: #ffffff;
   border-radius: 0px !important;
   font-size: 12px !important;
-  padding: 4px 12px !important;
+  padding: 4px 14px !important;
 }
 
 .ProductDescription {
